@@ -164,6 +164,18 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "HK6 TV"
 },
 
+
+{
+     "description": "Identite Chretienne TV est une chaîne généraliste nous émettons depuis Kinshasa, en République démocratique du Cong...",
+          "sources": [    
+		  "https://stream.berosat.live/hls/ictv/ictv.m3u8"
+		  ],
+	  "number": "207",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzY4NzQzMzdfUnYyR2s",
+          "title": "IC-TV"
+},
+
 {
      "description": "Bero Novelas télévision est une chaîne 100% culturelle émettant depuis Kinshasa en RDCongo.",
           "sources": [
@@ -778,16 +790,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 
 
 
-{
-     "description": "Identite Chretienne TV est une chaîne généraliste nous émettons depuis Kinshasa, en République démocratique du Cong...",
-          "sources": [    
-		  "https://stream.berosat.live/hls/ictv/ictv.m3u8"
-		  ],
-	  "number": "207",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzY4NzQzMzdfUnYyR2s",
-          "title": "IC-TV"
-},
 
 { 
   		"description": "=TOUT POUR JSUS=,   Kaka Ysu télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://ip-pro.berosat.live/hls/live/KAKA-YESU/index.m3u8" ], "number": "222", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI", "title": "KAKA YESU TV"
