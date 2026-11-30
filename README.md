@@ -1,6 +1,17 @@
 # BeroMain
 { "categories": [ { "name": "Movies", "videos": [
- {
+{
+     "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
+          "sources": [
+            "http://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8"
+          ],
+	  "number": "219",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE4X29sNVNE",
+          "title": "RT MWANGAZA"
+},
+
+{
       "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
           "sources": [
             "https://stream.berosat.live/hls/rtva/rtva.m3u8"
@@ -39,17 +50,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 
 { 
 	"description": "NTI TV est une chaîne privée émettant à Brazzaville", "sources": [ "https://stream.berosat.live/hls/nti-index/nti-index.m3u8" ], "number": "470", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDNfNDcxMDM2MjNf", "title": "NTI TV"
-},
-
-{
-     "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
-          "sources": [
-            "http://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8"
-          ],
-	  "number": "219",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE4X29sNVNE",
-          "title": "RT MWANGAZA"
 },
 
 { 
@@ -283,6 +283,18 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "subtitle": "All Channels",
           "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjRf",
           "title": "LOLLYWOOD HD TV"
+},
+
+
+{
+     "description": "Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
+          "sources": [
+            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
+          ],
+	  "number": "205",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
+          "title": "RTAE HD"
 },
 
 { 
@@ -744,14 +756,14 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
  },
 
 {
-     "description": "Gplus télévision, est une chaîne des Saints. Un jour dans le royaume de cieux. Nous émettons depuis la ville de Kinshasa en République Démocratique du Congo",
+     "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
           "sources": [
-            "https://stream.berosat.live/hls/gplus-tv/gplus-tv.m3u8"
+            "http://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8"
           ],
-	  "number": "104",
+	  "number": "219",
           "subtitle": "All Channels",
-          "thumb": "https://od.lk/s/NDZfOTE0MjEzMjhf/Gplustv.jpg",
-          "title": "GPLUS TV"
+          "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE4X29sNVNE",
+          "title": "RT MWANGAZA"
           }
         ] 
      }
@@ -1000,16 +1012,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 
 
 
-{
-     "description": "RTAE HD, la première chaine chrétienne en République Democratique du Congo sur TNT",
-          "sources": [
-            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
-          ],
-	  "number": "205",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
-          "title": "RTAE HD"
-},
 
 {
      "description": "Liberty Télévision, la chaîne d'expression.",
