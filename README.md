@@ -7,7 +7,7 @@
 {
      "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8"
           ],
 	  "number": "219",
           "subtitle": "All Channels",
@@ -59,7 +59,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Esaie 45 tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information. ESAIE 45 TELE vous accompagne pour la diffusion et la production audiovisuelle de vos contenus. Un instrument pour la groire du Dieu vivant, le pere de notre sauveur et seigneur Jesus-Christ. ESAIE 45 TELE, notre monde de la spiritualite.",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/ESAIE45-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/ESAIE45-TV/index.m3u8"
           ],
 	  "number": "59",
           "subtitle": "All Channels",
@@ -81,7 +81,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Radio Télé Cité de David, la première chaine chrétienne en République du Congo sur TNT. contactez-nous : citededavid242@gmail.com",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/CITE-DAVID/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/CITE-DAVID/index.m3u8"
           ],
 	  "number": "183",
           "subtitle": "All Channels",
@@ -95,7 +95,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Antenne A télévision est une chaîne thématique émettant en République Démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/ANTENNE-A/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/ANTENNE-A/index.m3u8"
           ],
 	  "number": "55",
           "subtitle": "All Channels",
@@ -106,7 +106,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "FryComs TV est une Television d’information générale qui  émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu.",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
           ],
 	  "number": "511",
           "subtitle": "All Channels",
@@ -130,7 +130,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
       "description": "Music Na Biso Télévision est une chaîne professionnelle entièrement dédiée au divertissement et à la valorisation de la musique africaine. Conçue comme la vitrine incontournable de la culture et des rythmes du continent, la chaîne propose une programmation dynamique mêlant la diffusion de clips vidéo de haute qualité, des émissions exclusives et des actualités musicales. Des grands classiques de la rumba congolaise aux tendances urbaines contemporaines, elle célèbre la richesse, la créativité et l'identité de « notre musique » pour faire vibrer les téléspectateurs.",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/MUSIC-BISO/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/MUSIC-BISO/index.m3u8"
           ],
 	  "number": "170",
           "subtitle": "All Channels",
@@ -145,7 +145,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Safina television est une chaîne généraliste émettant depuis la commune de Fungurume en Republique Democratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/SAFINA-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/SAFINA-TV/index.m3u8"
           ],
 	  "number": "170",
           "subtitle": "All Channels",
@@ -156,7 +156,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "HK6 TV & Radio est une chaîne généraliste basée à Lubumbashi, dans la province du Haut-Katanga, en République démocratique du Congo. Elle propose une programmation diversifiée destinée à informer, divertir, éduquer et accompagner son public au quotidien. À travers ses contenus télévisuels et radiophoniques, HK6 TV & Radio couvre notamment l’actualité, la politique, la société, la culture, le sport, la musique, l’économie et les faits de société. Ancrée dans la réalité locale tout en restant ouverte sur l’actualité nationale et internationale, la chaîne s’attache à offrir une information de proximité, des émissions de qualité et des programmes répondant aux attentes de son audience. HK6 TV, la chaîne au-delà de l'imagination!",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/HK6-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/HK6-TV/index.m3u8"
           ],
 	  "number": "211",
           "subtitle": "All Channels",
@@ -190,7 +190,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "MS TV est une chaîne généraliste qui diffuse que des predications, des informations, musiques, magazine et autres chritienne. qui émet depuis Lubumbashi, Province du Hut-Katanga, en République démocratique du Congo",
           "sources": [    
-		  "https://ip-pro.berosat.live/hls/live/MSTV/index.m3u8"
+		  "http://ip-pro.berosat.live/hls/live/MSTV/index.m3u8"
 		  ],
 	  "number": "142",
           "subtitle": "All Channels",
@@ -278,7 +278,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Cobla Television est une chaîne generaliste de divetissement émettant à partir de Kinshasa en République démocratique du Congo",
           "sources": [
-            "https://tv.berosat.live:8888/COBLA-TV/index.m3u8"
+            "http://tv.berosat.live:8888/COBLA-TV/index.m3u8"
           ],
 	  "number": "94",
           "subtitle": "All Channels",
@@ -335,7 +335,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Radio tele buisson ardent d’information générale qui  émet à partir de KINSHASA en République démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/RTBA/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/RTBA/index.m3u8"
           ],
 	  "number": "172",
           "subtitle": "All Channels",
@@ -390,7 +390,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "La Fondation Maluwa Télévision (FM TV), est une chaîne generaliste caummunautaire qui émettant en République Démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/FM-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/FM-TV/index.m3u8"
           ],
 	  "number": "143",
           "subtitle": "All Channels",
@@ -401,7 +401,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Lupundu Radio télévision est une chaine culturelle émettant depuis Kolwezi au Lualaba en République démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/LRTV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/LRTV/index.m3u8"
           ],
 	  "number": "213",
           "subtitle": "All Channels",
@@ -462,7 +462,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "ORTOLAN TV est une chaîne de télévision généraliste basée à Lubumbashi, dans la province du Haut-Katanga, en République démocratique du Congo. À travers une programmation riche et diversifiée, ORTOLAN TV propose à son public des contenus consacrés à l’information, la culture, la société, la politique, le sport, la musique, le divertissement et les grandes questions de l’actualité. Attachée à la valorisation des talents, des initiatives et des réalités de la société congolaise, la chaîne ambitionne de proposer une télévision moderne, dynamique et proche de son audience. ORTOLAN TV se veut également une vitrine des réussites, des potentialités et des initiatives qui contribuent au développement de la communauté. ORTOLAN TV — Le reflet de la grandeur.",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/ORTOLAN-TV/index.m3u8"
+            "http://ip-pro.berosat.live/hls/live/ORTOLAN-TV/index.m3u8"
           ],
 	  "number": "212",
           "subtitle": "All Channels",
