@@ -1,6 +1,9 @@
 # BeroMain
 { "categories": [ { "name": "Movies", "videos": [
 { 
+	"description": "KIN DIRECT TV est une chaîne de télévision caummunautaire émettant à partir de Kinshasa en République démocratique du Congo axée sur l'éducation, la paix, l'agro-élevage,, et l'encadrement des filles mères ainsi que des autochtones des zones minières", "sources": [ "https://stream.berosat.live/hls/kin-direct/kin-direct.m3u8" ], "number": "60", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE2XzRFYWhy", "title": "KIN DIRECT TV" },
+	
+{ 
 	"description": "NTI TV est une chaîne privée émettant à Brazzaville", "sources": [ "https://stream.berosat.live/hls/nti-index/nti-index.m3u8" ], "number": "470", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDNfNDcxMDM2MjNf", "title": "NTI TV"
 },
 
@@ -49,10 +52,6 @@
 },
 
 { 
-	"description": "Bienvenue sur Baraka télévision, Nous sommes un centre d'information et de divertissement, fournissant des mises a jour d'actualités, des rapports de trafic, des prévisions météorologiques et podcasts captivants qui vous tiennent au courant. Nos hôtes  expérimentés et compétents s'engagent dans des discussions animées, couvrant un large éventail de sujets, des événements actuels et des potins de célébrités aux tendances de style de vie et aux faits saillants sportifs.
-Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-ville, commune et ville de Likasi,dans la province du Haut-Katanga, en République Démocratique du Congo. Contacts: +243 99 537 11 46, +243 99 212 88 43, +243 82 68 36 111", "sources": [ "https://stream.berosat.live/hls/baraka-hd/baraka-hd.m3u8" ], "number": "391", "subtitle": "All Channels", "thumb": "https://od.lk/s/NzZfMTIyMTk4MDYzXw/barakatv.jpg", "title": "BARAKA TV" },
-
-{ 
   		"description": "Golgotha télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://stream.berosat.live/hls/golgotha-tv/golgotha-tv.m3u8" ], "number": "49", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDUwXw", "title": "GOLGOTHA TV"
 },
 
@@ -89,9 +88,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "CITE DE DAVID"
 },
 
-{ 
-	"description": "KIN DIRECT TV est une chaîne de télévision caummunautaire émettant à partir de Kinshasa en République démocratique du Congo axée sur l'éducation, la paix, l'agro-élevage,, et l'encadrement des filles mères ainsi que des autochtones des zones minières", "sources": [ "https://stream.berosat.live/hls/kin-direct/kin-direct.m3u8" ], "number": "60", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE2XzRFYWhy", "title": "KIN DIRECT TV" },
-
 {
      "description": "Antenne A télévision est une chaîne thématique émettant en République Démocratique du Congo",
           "sources": [
@@ -115,6 +111,17 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
+     "description": "Safina television est une chaîne généraliste émettant depuis la commune de Fungurume en Republique Democratique du Congo",
+          "sources": [
+            "http://ip-pro.berosat.live/hls/live/SAFINA-TV/index.m3u8"
+          ],
+	  "number": "170",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzA5NDg3OTFf",
+          "title": "SAFINA TV"
+},
+
+{
      "description": "Radio Télé Puissance est la première chaine chrétienne en République Democratique du Congo",
           "sources": [
             "https://stream.berosat.live/hls/rtp-hd/rtp-hd.m3u8"
@@ -125,7 +132,13 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "RTP"
 },
 
-{ "description": "Le Monde en 24H, l'autoroute de l'information ", "sources": [ "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8" ], "number": "52", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU3Xw", "title": "LE MONDE EN 24H" },
+{ "description": "Le Monde en 24H, l'autoroute de l'information ", "sources": [ "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8" ], "number": "52", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU3Xw", "title": "LE MONDE EN 24H" 
+},
+
+{ 
+	"description": "Bienvenue sur Baraka télévision, Nous sommes un centre d'information et de divertissement, fournissant des mises a jour d'actualités, des rapports de trafic, des prévisions météorologiques et podcasts captivants qui vous tiennent au courant. Nos hôtes  expérimentés et compétents s'engagent dans des discussions animées, couvrant un large éventail de sujets, des événements actuels et des potins de célébrités aux tendances de style de vie et aux faits saillants sportifs.
+Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-ville, commune et ville de Likasi,dans la province du Haut-Katanga, en République Démocratique du Congo. Contacts: +243 99 537 11 46, +243 99 212 88 43, +243 82 68 36 111", "sources": [ "https://stream.berosat.live/hls/baraka-hd/baraka-hd.m3u8" ], "number": "391", "subtitle": "All Channels", "thumb": "https://od.lk/s/NzZfMTIyMTk4MDYzXw/barakatv.jpg", "title": "BARAKA TV" 
+},
 
 {
       "description": "Music Na Biso Télévision est une chaîne professionnelle entièrement dédiée au divertissement et à la valorisation de la musique africaine. Conçue comme la vitrine incontournable de la culture et des rythmes du continent, la chaîne propose une programmation dynamique mêlant la diffusion de clips vidéo de haute qualité, des émissions exclusives et des actualités musicales. Des grands classiques de la rumba congolaise aux tendances urbaines contemporaines, elle célèbre la richesse, la créativité et l'identité de « notre musique » pour faire vibrer les téléspectateurs.",
@@ -143,14 +156,25 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
-     "description": "Safina television est une chaîne généraliste émettant depuis la commune de Fungurume en Republique Democratique du Congo",
+     "description": "Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
           "sources": [
-            "http://ip-pro.berosat.live/hls/live/SAFINA-TV/index.m3u8"
+            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
           ],
-	  "number": "170",
+	  "number": "205",
           "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzA5NDg3OTFf",
-          "title": "SAFINA TV"
+          "thumb": "https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
+          "title": "RTAE HD"
+},
+
+{ 
+      "description": "Destiny Channel TV est une la Chaîne chrétienne de développement et  Entreprenariat et autress",
+	   "sources": [
+            "https://stream.berosat.live/hls/destiny-channel/destiny-channel.m3u8"
+          ],
+          "subtitle": "All Channels",
+		  "number": "88",
+          "thumb": "https://od.lk/s/NDZfODEzNTU0NDJf/destinytv.jpg",
+          "title": "DESTINY CHANNEL"
 },
 
 {
@@ -276,17 +300,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
-     "description": "Cobla Television est une chaîne generaliste de divetissement émettant à partir de Kinshasa en République démocratique du Congo",
-          "sources": [
-            "http://tv.berosat.live:8888/COBLA-TV/index.m3u8"
-          ],
-	  "number": "94",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTQ5MzA3Mjc3X1VLRzlz",
-          "title": "COBLA TV"
-}, 
-
-{
      "description": "LOLLYWOOD HD TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries et de la musique locale du Haut-Katanga, en particulier de la ville de Lubumbashi. Elle met en lumière les talents congolais à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture lushoise, LOLLYWOOD HD TV diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale.",
           "sources": [
             "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8"
@@ -296,30 +309,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjRf",
           "title": "LOLLYWOOD HD TV"
 },
-
-
-{
-     "description": "Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
-          "sources": [
-            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
-          ],
-	  "number": "205",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfOTc1NTk3MTVfY2tqMjA",
-          "title": "RTAE HD"
-},
-
-{ 
-      "description": "Destiny Channel TV est une la Chaîne chrétienne de développement et  Entreprenariat et autress",
-	   "sources": [
-            "https://stream.berosat.live/hls/destiny-channel/destiny-channel.m3u8"
-          ],
-          "subtitle": "All Channels",
-		  "number": "88",
-          "thumb": "https://od.lk/s/NDZfODEzNTU0NDJf/destinytv.jpg",
-          "title": "DESTINY CHANNEL"
-},
-
 
 {
       "description": "Sentinelle TV est une chaîne chrétienne qui diffuse la bonne nouvelle de l'abondance de grâce à tous, dans le but d'aider les chretiens à découvrir les richesses de gloire qu'ils ont reçues lorsqu'ils ont été sauvés.",
@@ -344,17 +333,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
-     "description": "KIVULU TV INFO est une chaîne médiatique congolaise dédiée à l'information et à la valorisation du Kongo Central. Elle diffuse des actualités, reportages, interviews, émissions et débats sur la vie politique, sociale, économique, culturelle et sportive de la province. Elle met en lumière les réalités locales, les initiatives communautaires et les enjeux de développement, tout en donnant la parole à la population. KIVULU TV INFO : la voix du Kongo Central, proche de vous, partout dans le monde.",
-          "sources": [
-            "https://stream.berosat.live/hls/kivula-tv/kivula-tv.m3u8"
-          ],
-	  "number": "223",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfMTAwOTA4NDAwX25vRXFD",
-          "title": "KIVULU TV INFO"
-},
-
-{
       "description": "RT Afrika Telema TV est une chaîne de télévision généraliste émettant depuis République démocratique du Congo",
           "sources": [
             "https://stream.berosat.live/hls/afrika-index/afrika-index.m3u8"
@@ -364,17 +342,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "thumb": "https://od.lk/thumb/NzNfMTQ5MjY1MTgwX2w2SXRX",
           "title": "RT AFRIKA TELEMA"
  },
-
-  {
-     "description": "Bosenga ya Peuple télévision est une chaîne socio-politique qui émettantons depuis Kinshasa en République Démocratique du Congo. Nous Sommes sur Youtube, tiktok et Facebook / contact nous+243 824144053",
-          "sources": [
-            "https://stream.berosat.live/hls/bosenga-tv/bosenga-tv.m3u8"
-          ],
-	  "number": "173",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfMTAwODAyNjAyX1ZRUEJs",
-          "title": "BOSENGA YA PEUPLE"
-},
 
  {
      "description": "Kinoiserie TV est une chaîne de télévision spécialisée dans la promotion du cinéma, des séries. Elle met en lumière les talents à travers une programmation riche, captivante et 100% culturelle. 🎬 Au cœur de la culture, diffuse gratuitement des films, séries, documentaires et clips musicaux produits localement, tout en offrant un espace aux jeunes créateurs et artistes pour faire rayonner leur art à l’échelle nationale et internationale.",
@@ -409,43 +376,23 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "LRTV"
 },
 
+{
+     "description": "Cobla Television est une chaîne generaliste de divetissement émettant à partir de Kinshasa en République démocratique du Congo",
+          "sources": [
+            "http://tv.berosat.live:8888/COBLA-TV/index.m3u8"
+          ],
+	  "number": "94",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTQ5MzA3Mjc3X1VLRzlz",
+          "title": "COBLA TV"
+}, 
+
 { 
     "description":"champion tv est une chaîne panafricaine à caractère business pour la promotion du shopping, l’entrepreneuriat , Économie -culture et autres activités génératrices de de revenus.", "sources": [ "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8" ], "number": "50", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQyXw", "title": "CHAMPION TV" 
 },
 
 {
-     "description": "Nguya Aigle est une chaine de Television généralaliste qui  émet à partir de Kinshasa, en République démocratique du Congo.",
-          "sources": [
-            "https://stream.berosat.live/hls/nguya-aigle/nguya-aigle.m3u8"
-          ],
-	  "number": "198",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzM0NTU0MDJfeE5Icks",
-          "title": "NGUYA TV"
-},
-
-{
-     "description": "SMK Kongo est une chaîne de télévision basée sur l'économie, emettant en République démocratique du Congo",
-          "sources": [
-            "https://stream.berosat.live/hls/smk-kongo/smk-kongo.m3u8"
-          ],
-	  "number": "208",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTQ3NzcwOTU4X0s2Vzgy",
-          "title": "SMK KONGO"
-},
-
-{ "description": "DER TV (DESTINED TO REIGN CHURCH) ou encore (EGLISE DESTINEE A REGNER) est une chaîne chrétienne qui diffuse la bonne nouvelle de l'abondance de grâce à tous, dans le but d'aider les chretiens à découvrir les richesses de gloire qu'ils ont reçues lorsqu'ils ont été sauvés. C'est une chaîne qui appartient à Église Destinée à Régner..", "sources": [ "https://stream.berosat.live/hls/der-tv/der-tv.m3u8" ], "number": "64", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ0Xw", "title": "DER-TV" },
-
-{
-     "description": "𝐖𝐀𝐙𝐈 𝐖𝐀𝐙𝐈 𝐌𝐞𝐝𝐢𝐚 𝐞𝐬𝐭 𝐮𝐧𝐞 𝐚𝐠𝐞𝐧𝐜𝐞 𝐝𝐞 𝐩𝐫𝐞𝐬𝐬𝐞 𝐛𝐚𝐬é à 𝐋𝐮𝐛𝐮𝐦𝐛𝐚𝐬𝐡𝐢 𝐞𝐧 𝐑é𝐩𝐮𝐛𝐥𝐢𝐪𝐮𝐞 𝐃é𝐦𝐨𝐜𝐫𝐚𝐭𝐢𝐪𝐮𝐞 𝐝𝐮 𝐂𝐨𝐧𝐠𝐨. 𝐍𝐨𝐮𝐬 𝐭𝐫𝐚𝐢𝐭𝐨𝐧𝐬 𝐞𝐭 𝐝𝐢𝐟𝐟𝐮𝐬𝐢𝐨𝐧 𝐥𝐞𝐬 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧𝐬 𝐠é𝐧é𝐫𝐚𝐥𝐞𝐬 𝐞𝐧 𝐭𝐨𝐮𝐭𝐞 𝐜𝐥𝐚𝐫𝐭é 𝐞𝐭 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐚𝐛𝐢𝐥𝐢𝐭é.",
-          "sources": [
-            "https://stream.berosat.live/hls/wazi-tv/wazi-tv.m3u8"
-          ],
-	  "number": "213",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfMTAxMDI5MDY4X01rYVVQ",
-          "title": "WAZI-WAZI TV"
+     "description": "DER TV (DESTINED TO REIGN CHURCH) ou encore (EGLISE DESTINEE A REGNER) est une chaîne chrétienne qui diffuse la bonne nouvelle de l'abondance de grâce à tous, dans le but d'aider les chretiens à découvrir les richesses de gloire qu'ils ont reçues lorsqu'ils ont été sauvés. C'est une chaîne qui appartient à Église Destinée à Régner..", "sources": [ "https://stream.berosat.live/hls/der-tv/der-tv.m3u8" ], "number": "64", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ0Xw", "title": "DER-TV" 
 },
 
 {
@@ -459,27 +406,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "VOX KONGO TV"
 },
 
-{
-     "description": "ORTOLAN TV est une chaîne de télévision généraliste basée à Lubumbashi, dans la province du Haut-Katanga, en République démocratique du Congo. À travers une programmation riche et diversifiée, ORTOLAN TV propose à son public des contenus consacrés à l’information, la culture, la société, la politique, le sport, la musique, le divertissement et les grandes questions de l’actualité. Attachée à la valorisation des talents, des initiatives et des réalités de la société congolaise, la chaîne ambitionne de proposer une télévision moderne, dynamique et proche de son audience. ORTOLAN TV se veut également une vitrine des réussites, des potentialités et des initiatives qui contribuent au développement de la communauté. ORTOLAN TV — Le reflet de la grandeur.",
-          "sources": [
-            "http://ip-pro.berosat.live/hls/live/ORTOLAN-TV/index.m3u8"
-          ],
-	  "number": "212",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTQ4MDQyNDIyX1hQS1N0",
-          "title": "ORTOLAN TV"
-},
-
- {
-     "description": "Pro FM television la Fréquence de pro par le Pro, Nous sommes une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
-          "sources": [
-            "https://stream.berosat.live/hls/pro-tv/pro-tv.m3u8"
-          ],
-	  "number": "178",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDNfNDcxMTY2NzFf",
-          "title": "PRO TV"
-},
 
 {
      "description": "Afri TV est une chaîne généraliste  qui diffuse que des predications, des informations, musiques, magazine et autres  émettant depuis la République démocratique du Congo.",
@@ -509,23 +435,12 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
     "description": "Top Novelas TV est une chaine divertissement, des films et series Novelas mexicains, Bresiliennes, Europeens et autres",
     "sources": [
-     "https://pro-iptv.berosat.live/hls/top-novelas/index.m3u8"
+     "https://pro-iptv.berosat.live/hls/novelas-tv/index.m3u8"
           ],
 	 "number": "421",
      "subtitle": "All Channel",
      "thumb": "https://od.lk/s/NDZfNzAzMTE3NDBf/top-novelastv.png",
      "title": "TOP NOVELAS"
-  },
-
-  {
-     "description": "S-Médias Tv3, la chaîne d'Excellence dans l'Événementiel et Informations en Republique Democratique du Congo.",
-          "sources": [
-            "https://stream.berosat.live/hls/s-media-stream/s-media-stream.m3u8"
-          ],
-	  "number": "85",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU1Xw",
-          "title": "S-MEDIAS TV 3"
 },
 
 {
@@ -540,34 +455,20 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
-     "description": "RTE TV tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information.",
-          "sources": [
-            "https://stream.berosat.live/hls/rte-tv/rte-tv.m3u8"
-          ],
-	  "number": "48",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU4Xw",
-          "title": "RTE TV HD"
- },
-
-  { "description": "FREDERICK MUYESU GOSPEL RADIO TELEVISION, NOUS SOMMES LA TELEVISION ET RADIO CHRETIENNE POUR LES EVANGELISATION DE LA PAROLE DE DIEU. LA BIBLE NOUS DIT. TOUT POUVOIR M'A ETE DONNE DANS LE CIEL ET SUR LA TERRE LA TERRE. ALLEZ, FAITES DE TOUTES LES NATIONS DES DISCIPLES ,LES BAPTISANT AU NOM DU PÈRE DU FILS ET DU SAINT ESPRIT ET ENSEIGNEZ-LEUR A OBSERVER TOUT CE QUE JE VOUS AI PRESCRIT. ET VOICI JE SUIS AVEC VOUS TOUS LES JOUR,JUSQU'A LA FIN DU MONDE. FM.GRTV; Tout pouvoir m'a été donné dans le ciel et sur la terre. Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint Esprit, et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde.", "sources": [ "https://stream.berosat.live/hls/fmg-tv/fmg-tv.m3u8" ], "number": "109", "subtitle": "All Channels", "thumb": "https://od.lk/s/NDZfNzc3ODExOTFf/FMGRTV.jpg", "title": "FMG-RTV" },
+     "description": "FREDERICK MUYESU GOSPEL RADIO TELEVISION, NOUS SOMMES LA TELEVISION ET RADIO CHRETIENNE POUR LES EVANGELISATION DE LA PAROLE DE DIEU. LA BIBLE NOUS DIT. TOUT POUVOIR M'A ETE DONNE DANS LE CIEL ET SUR LA TERRE LA TERRE. ALLEZ, FAITES DE TOUTES LES NATIONS DES DISCIPLES ,LES BAPTISANT AU NOM DU PÈRE DU FILS ET DU SAINT ESPRIT ET ENSEIGNEZ-LEUR A OBSERVER TOUT CE QUE JE VOUS AI PRESCRIT. ET VOICI JE SUIS AVEC VOUS TOUS LES JOUR,JUSQU'A LA FIN DU MONDE. FM.GRTV; Tout pouvoir m'a été donné dans le ciel et sur la terre. Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint Esprit, et enseignez-leur à observer tout ce que je vous ai prescrit. Et voici, je suis avec vous tous les jours, jusqu'à la fin du monde.", "sources": [ "https://stream.berosat.live/hls/fmg-tv/fmg-tv.m3u8" ], "number": "109", "subtitle": "All Channels", "thumb": "https://od.lk/s/NDZfNzc3ODExOTFf/FMGRTV.jpg", "title": "FMG-RTV" 
+},
 
 
- { "description": "Boss Brother est la premier chaine de la Diaspora Congolaise Europe & Americque SepelaTV canal 121 En RDC et Afrique sur StarTimes Canal 776 Afrique et Europe sur IntelSat frequence: 401 1599 - Hortizontal Facebook LIVE Diffusée en direct sur www.thebossbrothers.co.uk/ contact-thebossbrothersstudio@gmail.com et +44 7802 730590", "sources": [ "http://37.187.138.41:80/BOSSBROTHERSTV/index.m3u8" ], "number": "54", "subtitle": "All Channels", "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQql4D9wYvXjE1pxnQz_JvdznoJplG_ylrQNg&usqp=CAU.jpg", "title": "BOSS BROTHER" }, 
+ { 
+         "description": "Boss Brother est la premier chaine de la Diaspora Congolaise Europe & Americque SepelaTV canal 121 En RDC et Afrique sur StarTimes Canal 776 Afrique et Europe sur IntelSat frequence: 401 1599 - Hortizontal Facebook LIVE Diffusée en direct sur www.thebossbrothers.co.uk/ contact-thebossbrothersstudio@gmail.com et +44 7802 730590", "sources": [ "http://37.187.138.41:80/BOSSBROTHERSTV/index.m3u8" ], "number": "54", "subtitle": "All Channels", "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQql4D9wYvXjE1pxnQz_JvdznoJplG_ylrQNg&usqp=CAU.jpg", "title": "BOSS BROTHER" 
+}, 
 
- {"description":"Espoir TV est une chaine de télévision....","sources":["https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8"], "number": "72", "subtitle":"By Channel","thumb":"https://od.lk/thumb/NDNfNDcxMDM2OTlf","title":"ESPOIR TV"},
-
-{"description": "POURIM RTV — La Voix de l’Émancipation Spirituelle, Pourim RTV est une chaîne de radio-télévision web chrétienne prophétique, née pour être le canal de l’émancipation spirituelle de l’homme et de sa famille. Elle diffuse 24h/24 un contenu inspiré, puissant et centré sur la transformation des vies par la Parole de Dieu, la prière, l’adoration, l’enseignement biblique profond et des émissions qui réveillent la destinée. Notre mission : Délivrer, enseigner, équiper et élever des hommes et des femmes pour un impact durable dans le monde spirituel et physique. À travers ses programmes dynamiques et prophétiques, *Pourim RTV* brise les chaînes de l’ignorance, restaure les familles, éveille les consciences, et conduit chacun à découvrir son identité, sa mission et sa place dans le plan divin. Pourim RTV est une voix prophétique pour les temps de la fin.", "sources":["https://video.streamerr.co/hls/sd2db0e477d/live.m3u8"], "number": "75", "subtitle":"All Channels","thumb":"https://od.lk/s/NDZfODI4MzE5MDBf/pourim.jpg","title": "POURIM-RTV"},
+ {
+       "description":"Espoir TV est une chaine de télévision....","sources":["https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8"], "number": "72", "subtitle":"By Channel","thumb":"https://od.lk/thumb/NDNfNDcxMDM2OTlf","title":"ESPOIR TV"
+},
 
 {
-     "description": "Moba Vision TV est une Television généraliste depuis la République démocratique du Congo.",
-          "sources": [
-            "https://stream.berosat.live/hls/moba-vision/moba-vision.m3u8"
-          ],
-	  "number": "155",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjVf",
-          "title": "MOBA-VISION"
+    "description": "POURIM RTV — La Voix de l’Émancipation Spirituelle, Pourim RTV est une chaîne de radio-télévision web chrétienne prophétique, née pour être le canal de l’émancipation spirituelle de l’homme et de sa famille. Elle diffuse 24h/24 un contenu inspiré, puissant et centré sur la transformation des vies par la Parole de Dieu, la prière, l’adoration, l’enseignement biblique profond et des émissions qui réveillent la destinée. Notre mission : Délivrer, enseigner, équiper et élever des hommes et des femmes pour un impact durable dans le monde spirituel et physique. À travers ses programmes dynamiques et prophétiques, *Pourim RTV* brise les chaînes de l’ignorance, restaure les familles, éveille les consciences, et conduit chacun à découvrir son identité, sa mission et sa place dans le plan divin. Pourim RTV est une voix prophétique pour les temps de la fin.", "sources":["https://video.streamerr.co/hls/sd2db0e477d/live.m3u8"], "number": "75", "subtitle":"All Channels","thumb":"https://od.lk/s/NDZfODI4MzE5MDBf/pourim.jpg","title": "POURIM-RTV"
 },
 
 {
@@ -665,8 +566,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "title": "RTNC SD"
  },
 
-  { "description": "La Radio-Télévision nationale congolaise est créée en 1945. Elle prend le nom de « Office zaïrois de radiodiffusion et de télévision (OZRT) » à l'époque du Zaïre de 1971 à 1997, elle était d'ailleurs la seule agence zaïroise à diffuser sur les ondes hertziennes depuis la loi de 1972. Elle a pris son nom actuel le 17 mai 1997, à la suite de l'arrivée au pouvoir d'AFDL, le parti de Laurent-Désiré Kabila.", "sources": [ "https://tnt-television.com/RTNC_ZAP/index.m3u8" ], "number": "99", "subtitle": "All Channels", "thumb": "https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png", "title": "RTNC HD" },
-
  {
      "description": "Tele 50 est la chaîne d'Excellence dans l'Événementiel et Informations en Republique Democratique du Congo.",
           "sources": [
@@ -724,7 +623,136 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "title": "OUAVILA'S TV"
 }, 
 
+{
+     "description": "RTE TV tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information.",
+          "sources": [
+            "https://stream.berosat.live/hls/rte-tv/rte-tv.m3u8"
+          ],
+	  "number": "48",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU4Xw",
+          "title": "RTE TV HD"
+ },
+
  {
+     "description": "S-Médias Tv3, la chaîne d'Excellence dans l'Événementiel et Informations en Republique Democratique du Congo.",
+          "sources": [
+            "https://stream.berosat.live/hls/s-media-stream/s-media-stream.m3u8"
+          ],
+	  "number": "85",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU1Xw",
+          "title": "S-MEDIAS TV 3"
+},
+
+{
+     "description": "Nguya Aigle est une chaine de Television généralaliste qui  émet à partir de Kinshasa, en République démocratique du Congo.",
+          "sources": [
+            "https://stream.berosat.live/hls/nguya-aigle/nguya-aigle.m3u8"
+          ],
+	  "number": "198",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzM0NTU0MDJfeE5Icks",
+          "title": "NGUYA TV"
+},
+
+{ 
+	"description": "KIN DIRECT TV est une chaîne de télévision caummunautaire émettant à partir de Kinshasa en République démocratique du Congo axée sur l'éducation, la paix, l'agro-élevage,, et l'encadrement des filles mères ainsi que des autochtones des zones minières", "sources": [ "https://stream.berosat.live/hls/kin-direct/kin-direct.m3u8" ], "number": "60", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE2XzRFYWhy", "title": "KIN DIRECT TV" 
+	       }
+        ] 
+     }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+     "description": "SMK Kongo est une chaîne de télévision basée sur l'économie, emettant en République démocratique du Congo",
+          "sources": [
+            "https://stream.berosat.live/hls/smk-kongo/smk-kongo.m3u8"
+          ],
+	  "number": "208",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTQ3NzcwOTU4X0s2Vzgy",
+          "title": "SMK KONGO"
+},
+{
+     "description": "Bosenga ya Peuple télévision est une chaîne socio-politique qui émettantons depuis Kinshasa en République Démocratique du Congo. Nous Sommes sur Youtube, tiktok et Facebook / contact nous+243 824144053",
+          "sources": [
+            "https://stream.berosat.live/hls/bosenga-tv/bosenga-tv.m3u8"
+          ],
+	  "number": "173",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAwODAyNjAyX1ZRUEJs",
+          "title": "BOSENGA YA PEUPLE"
+},
+{
+     "description": "KIVULU TV INFO est une chaîne médiatique congolaise dédiée à l'information et à la valorisation du Kongo Central. Elle diffuse des actualités, reportages, interviews, émissions et débats sur la vie politique, sociale, économique, culturelle et sportive de la province. Elle met en lumière les réalités locales, les initiatives communautaires et les enjeux de développement, tout en donnant la parole à la population. KIVULU TV INFO : la voix du Kongo Central, proche de vous, partout dans le monde.",
+          "sources": [
+            "https://stream.berosat.live/hls/kivula-tv/kivula-tv.m3u8"
+          ],
+	  "number": "223",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAwOTA4NDAwX25vRXFD",
+          "title": "KIVULU TV INFO"
+},
+ {
+     "description": "𝐖𝐀𝐙𝐈 𝐖𝐀𝐙𝐈 𝐌𝐞𝐝𝐢𝐚 𝐞𝐬𝐭 𝐮𝐧𝐞 𝐚𝐠𝐞𝐧𝐜𝐞 𝐝𝐞 𝐩𝐫𝐞𝐬𝐬𝐞 𝐛𝐚𝐬é à 𝐋𝐮𝐛𝐮𝐦𝐛𝐚𝐬𝐡𝐢 𝐞𝐧 𝐑é𝐩𝐮𝐛𝐥𝐢𝐪𝐮𝐞 𝐃é𝐦𝐨𝐜𝐫𝐚𝐭𝐢𝐪𝐮𝐞 𝐝𝐮 𝐂𝐨𝐧𝐠𝐨. 𝐍𝐨𝐮𝐬 𝐭𝐫𝐚𝐢𝐭𝐨𝐧𝐬 𝐞𝐭 𝐝𝐢𝐟𝐟𝐮𝐬𝐢𝐨𝐧 𝐥𝐞𝐬 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧𝐬 𝐠é𝐧é𝐫𝐚𝐥𝐞𝐬 𝐞𝐧 𝐭𝐨𝐮𝐭𝐞 𝐜𝐥𝐚𝐫𝐭é 𝐞𝐭 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐚𝐛𝐢𝐥𝐢𝐭é.",
+          "sources": [
+            "https://stream.berosat.live/hls/wazi-tv/wazi-tv.m3u8"
+          ],
+	  "number": "213",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAxMDI5MDY4X01rYVVQ",
+          "title": "WAZI-WAZI TV"
+},
+
+{
+     "description": "ORTOLAN TV est une chaîne de télévision généraliste basée à Lubumbashi, dans la province du Haut-Katanga, en République démocratique du Congo. À travers une programmation riche et diversifiée, ORTOLAN TV propose à son public des contenus consacrés à l’information, la culture, la société, la politique, le sport, la musique, le divertissement et les grandes questions de l’actualité. Attachée à la valorisation des talents, des initiatives et des réalités de la société congolaise, la chaîne ambitionne de proposer une télévision moderne, dynamique et proche de son audience. ORTOLAN TV se veut également une vitrine des réussites, des potentialités et des initiatives qui contribuent au développement de la communauté. ORTOLAN TV — Le reflet de la grandeur.",
+          "sources": [
+            "http://ip-pro.berosat.live/hls/live/ORTOLAN-TV/index.m3u8"
+          ],
+	  "number": "212",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTQ4MDQyNDIyX1hQS1N0",
+          "title": "ORTOLAN TV"
+},
+
+ {
+     "description": "Pro FM television la Fréquence de pro par le Pro, Nous sommes une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
+          "sources": [
+            "https://stream.berosat.live/hls/pro-tv/pro-tv.m3u8"
+          ],
+	  "number": "178",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDNfNDcxMTY2NzFf",
+          "title": "PRO TV"
+},
+{
+     "description": "Moba Vision TV est une Television généraliste depuis la République démocratique du Congo.",
+          "sources": [
+            "https://stream.berosat.live/hls/moba-vision/moba-vision.m3u8"
+          ],
+	  "number": "155",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjVf",
+          "title": "MOBA-VISION"
+},
+
+{
      "description": "infos Plus Magazine télévision, est une chaîne généraliste émettant en République Démocratique du Congo, Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques.",
           "sources": [
             "https://ip-pro.berosat.live/hls/live/INFOS-PLUS/index.m3u8"
@@ -745,6 +773,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "thumb": "https://od.lk/thumb/M18zMzA5NDg0MThf",
           "title": "AMANI TV"
  }, 
+   { "description": "La Radio-Télévision nationale congolaise est créée en 1945. Elle prend le nom de « Office zaïrois de radiodiffusion et de télévision (OZRT) » à l'époque du Zaïre de 1971 à 1997, elle était d'ailleurs la seule agence zaïroise à diffuser sur les ondes hertziennes depuis la loi de 1972. Elle a pris son nom actuel le 17 mai 1997, à la suite de l'arrivée au pouvoir d'AFDL, le parti de Laurent-Désiré Kabila.", "sources": [ "https://tnt-television.com/RTNC_ZAP/index.m3u8" ], "number": "99", "subtitle": "All Channels", "thumb": "https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png", "title": "RTNC HD" },
  {
      "description": "Elan TV est une Télévision est une chaîne generaliste pour vos divertissement avec sport. film évasion, musique, émissions.cultes etc... Nous Émettons depuis la République Démocratique du Congo. Pour tout contact : garcialdj0@gmail.com",
           "sources": [
@@ -766,24 +795,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE3X2NncXZp",
           "title": "C-ONE TV"
  },
-
-{ 
-	"description": "NTI TV est une chaîne privée émettant à Brazzaville", "sources": [ "https://stream.berosat.live/hls/nti-index/nti-index.m3u8" ], "number": "470", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NDNfNDcxMDM2MjNf", "title": "NTI TV"
-          }
-        ] 
-     }
-  ]
-}
-
-
-
-
-
-
-
-
-
-
 { 
   		"description": "=TOUT POUR JSUS=,   Kaka Ysu télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://ip-pro.berosat.live/hls/live/KAKA-YESU/index.m3u8" ], "number": "222", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI", "title": "KAKA YESU TV"
 },
