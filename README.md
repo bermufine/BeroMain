@@ -379,7 +379,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Cobla Television est une chaîne generaliste de divetissement émettant à partir de Kinshasa en République démocratique du Congo",
           "sources": [
-            "http://tv.berosat.live:8888/COBLA-TV/index.m3u8"
+            "https://tv.berosat.live:8888/COBLA-TV/index.m3u8"
           ],
 	  "number": "94",
           "subtitle": "All Channels",
