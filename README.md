@@ -1,6 +1,17 @@
 # BeroMain
 { "categories": [ { "name": "Movies", "videos": [
 {
+     "description": "Saint Martin est une chaîne de télévision privée basée en Cote d'Ivoire",
+          "sources": [
+            "https://ip-pro.berosat.live/hls/live/SM-TV/index.m3u8"
+          ],
+	  "number": "217",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfOTkxOTMzMzFfdjNjMEk",
+          "title": "S-MARTIN TV"
+},
+		  
+{
      "description": "FryComs TV est une Television d’information générale qui  émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu.",
           "sources": [
             "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
@@ -167,6 +178,10 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 { 
+  		"description": "=TOUT POUR JSUS=,   Kaka Ysu télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://ip-pro.berosat.live/hls/live/KAKA-YESU/index.m3u8" ], "number": "222", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI", "title": "KAKA YESU TV"
+},
+
+{ 
       "description": "Destiny Channel TV est une la Chaîne chrétienne de développement et  Entreprenariat et autress",
 	   "sources": [
             "https://stream.berosat.live/hls/destiny-channel/destiny-channel.m3u8"
@@ -187,7 +202,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "thumb": "https://od.lk/thumb/NzNfMTQ4MDQyMzcyX2NrdWNF",
           "title": "HK6 TV"
 },
-
 
 {
      "description": "Identite Chretienne TV est une chaîne généraliste nous émettons depuis Kinshasa, en République démocratique du Cong...",
@@ -308,10 +322,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "subtitle": "All Channels",
           "thumb": "https://od.lk/thumb/NDZfMTAwOTQwNzE3X2NncXZp",
           "title": "C-ONE TV"
- },
- 
-{ 
-  		"description": "=TOUT POUR JSUS=,   Kaka Ysu télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://ip-pro.berosat.live/hls/live/KAKA-YESU/index.m3u8" ], "number": "222", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/M18zMzk5OTEwMThfMml4RWI", "title": "KAKA YESU TV"
 },
 
 {
@@ -671,14 +681,14 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 },
 
 {
-     "description": "FryComs TV est une Television d’information générale qui  émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu.",
+     "description": "Saint Martin est une chaîne de télévision privée basée en Cote d'Ivoire",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
+            "https://ip-pro.berosat.live/hls/live/SM-TV/index.m3u8"
           ],
-	  "number": "511",
+	  "number": "217",
           "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ5Xw",
-          "title": "FRYCOMS TV"
+          "thumb": "https://od.lk/thumb/NDZfOTkxOTMzMzFfdjNjMEk",
+          "title": "S-MARTIN TV"
           }
         ] 
      }
@@ -816,16 +826,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "thumb": "https://od.lk/s/NDZfOTIyNjcyNTZf/Espectele.jpg",
           "title": "ESPEC TV"
  },
- {
-     "description": "Saint Martin est une chaîne de télévision privée basée en Cote d'Ivoire",
-          "sources": [
-            "https://stream.berosat.live/hls/sm-tv/sm-tv.m3u8"
-          ],
-	  "number": "217",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfOTkxOTMzMzFfdjNjMEk",
-          "title": "S-MARTIN TV"
-},
+ 
 {
      "description": "NURU radio télévision c’est une chaîne religieuse émettant depuis la République démocratique du Congo 🇨🇩 dans la province du haut katanga tout précisément dans la ville de LIKASI NOTRE fréquence radio 90.5 Fm ,  525.25 MHz à la télévision",
           "sources": [
