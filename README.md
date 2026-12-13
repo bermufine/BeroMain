@@ -415,7 +415,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Lupundu Radio télévision est une chaine culturelle émettant depuis Kolwezi au Lualaba en République démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/LRTV/index.m3u8"
+            "https://ip-pro.berosat.live/hls/live/LRTVdddddddddddd/index.m3u8"
           ],
 	  "number": "213",
           "subtitle": "All Channels",
