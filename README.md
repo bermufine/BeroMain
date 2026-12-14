@@ -272,7 +272,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "JERUBAAL TV, est une chaîne télévision qui nous réconcilie avec le CHRIST, Évangélisations, Prédications et Enseignants de la Parole de DIEU, Prières d’impact, Transformation....",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/jerubaal-hd/index.m3u8"
+            "https://stream.berosat.live/hls/jerubaal/jerubaal.m3u8"
           ],
 	  "number": "163",
           "subtitle": "All Channels",
