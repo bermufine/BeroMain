@@ -303,15 +303,15 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
-     "description": "La Voix du Réveil télévision est une chaine culturelle émettant depuis la République démocratique du Congo",
+     "description": "RTE TV tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information.",
           "sources": [
-            "https://stream.berosat.live/hls/voix-reveil/voix-reveil.m3u8"
+            "https://pro-iptv.berosat.live/hls/rte-hd/index.m3u8"
           ],
-	  "number": "175",
+	  "number": "48",
           "subtitle": "All Channels",
-          "thumb": "https://od.lk/s/NDNfNDcyMjI0OTBf/lavoixreveil.jpg",
-          "title": "LA VOIX DU RÉVEIL"
-},
+          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU4Xw",
+          "title": "RTE TV HD"
+ },
 
 {
      "description": "BSM TV (La Bonne Semence dans le Monde Télévision) est ume chaîne chrétienne émettant depuis Kinshasa en République Démocratique du Congo",
@@ -670,17 +670,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 }, 
 
 {
-     "description": "RTE TV tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information.",
-          "sources": [
-            "https://stream.berosat.live/hls/rte-tv/rte-tv.m3u8"
-          ],
-	  "number": "48",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU4Xw",
-          "title": "RTE TV HD"
- },
-
- {
      "description": "S-Médias Tv3, la chaîne d'Excellence dans l'Événementiel et Informations en Republique Democratique du Congo.",
           "sources": [
             "https://stream.berosat.live/hls/s-media-stream/s-media-stream.m3u8"
@@ -689,6 +678,17 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "subtitle": "All Channels",
           "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDU1Xw",
           "title": "S-MEDIAS TV 3"
+},
+
+{
+     "description": "La Voix du Réveil télévision est une chaine culturelle émettant depuis la République démocratique du Congo",
+          "sources": [
+            "https://stream.berosat.live/hls/voix-reveil/voix-reveil.m3u8"
+          ],
+	  "number": "175",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/s/NDNfNDcyMjI0OTBf/lavoixreveil.jpg",
+          "title": "LA VOIX DU RÉVEIL"
 },
 
 {
