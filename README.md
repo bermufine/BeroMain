@@ -439,6 +439,17 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 },
 
 {
+     "description": "Bamwetu Xstream TV 🇨🇩 est une plateforme audiovisuelle dédiée à la promotion des talents, de la culture, de la musique, de l'entrepreneuriat et de l'innovation congolaise. Nous informons, divertissons et valorisons les initiatives qui font avancer notre société. émettant depuis Lubumbashi en République démocratique du Congo",
+          "sources": [
+            "https://pro-iptv.berosat.live/hls/bmt-hd/index.m3u8"
+          ],
+	  "number": "130",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAyMTA0NTk1X1BqdnNJ",
+          "title": "BAMWETU TV"
+},
+
+{
      "description": "DER TV (DESTINED TO REIGN CHURCH) ou encore (EGLISE DESTINEE A REGNER) est une chaîne chrétienne qui diffuse la bonne nouvelle de l'abondance de grâce à tous, dans le but d'aider les chretiens à découvrir les richesses de gloire qu'ils ont reçues lorsqu'ils ont été sauvés. C'est une chaîne qui appartient à Église Destinée à Régner..", "sources": [ "https://stream.berosat.live/hls/der-tv/der-tv.m3u8" ], "number": "64", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ0Xw", "title": "DER-TV" 
 },
 
@@ -1888,16 +1899,7 @@ Idéale pour les marques, formateurs et distributeurs souhaitant valoriser leurs
           "title": "HERTINA TV"
 },
 
-  {
-     "description": "Bamwetu télévision, est une chaîne généraliste émettant a Lubumbashi en République Démocratique du Congo, Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques.",
-          "sources": [
-            "https://stream.berosat.live:19360/bamwetu-tv/bamwetu-tv.m3u8"
-          ],
-	  "number": "899",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/s/NzZfMTIyMTk3OTkzXw/bamwetu.jpg",
-          "title": "BAMWETU TV"
-},
+  
 
 {"description": "C.E.P.P.A television  est une chaîne chretienne, née pour être le canal de l’émancipation spirituelle de l’homme et de sa famille. Elle diffuse 24h/24 un contenu inspiré, puissant et centré sur la transformation des vies par la Parole de Dieu, la prière, l’adoration, l’enseignement biblique profond et des émissions qui réveillent la destinée. Notre mission : Délivrer, enseigner, équiper et élever des hommes et des femmes pour un impact durable dans le monde spirituel et physique. À travers ses programmes dynamiques et prophétiques, la chaînes restaure les familles, éveille les consciences, et conduit chacun à découvrir son identité, sa mission et sa place dans le plan divin.","sources":["https://stream.berosat.live:19360/ceppa-tv/ceppa-tv.m3u8"], "number": "785", "subtitle":"All Channels","thumb":"https://od.lk/s/NDZfODU1MTEzNzdf/ceppatv.jpg","title": "CEPPA TV"},
 
