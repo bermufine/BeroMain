@@ -113,7 +113,7 @@
 {
      "description": "Antenne A télévision est une chaîne thématique émettant en République Démocratique du Congo",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/ANTENNE-A/index.m3u8"
+            "https://ip-pro.berosat.live/hls/live/ANTENNE-A/index.Tm3u8"
           ],
 	  "number": "55",
           "subtitle": "All Channels",
