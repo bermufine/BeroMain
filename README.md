@@ -305,7 +305,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "RTE TV tele est une chaine thematique a caractere religieux, apolitique; Nous prechons Jesus-Christ est Seigneur et le seul vrai Dieu. Nous sommes une plateforme d'evangelisation, d'hexhortation, d'education, d'encouragement et d'information.",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/rte-hd/index.m3u8"
+            "https://pro-iptv.berosat.live/hls/rte-tv/index.m3u8"
           ],
 	  "number": "48",
           "subtitle": "All Channels",
@@ -410,17 +410,6 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "subtitle": "All Channels",
           "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjNf",
           "title": "KINOISERIE TV"
-},
-
-{
-     "description": "La Fondation Maluwa Télévision (FM TV), est une chaîne generaliste caummunautaire qui émettant en République Démocratique du Congo",
-          "sources": [
-            "https://ip-pro.berosat.live/hls/live/FM-TV/index.m3u8"
-          ],
-	  "number": "143",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ4Xw",
-          "title": "FM TV"
 },
 
 {
@@ -721,6 +710,17 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "subtitle": "All Channels",
           "thumb": "https://od.lk/thumb/M18zMzM0NTU0MDJfeE5Icks",
           "title": "NGUYA TV"
+},
+
+{
+     "description": "La Fondation Maluwa Télévision (FM TV), est une chaîne generaliste caummunautaire qui émettant en République Démocratique du Congo",
+          "sources": [
+            "https://ip-pro.berosat.live/hls/live/FM-TV/index.m3u8"
+          ],
+	  "number": "143",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ4Xw",
+          "title": "FM TV"
 },
 
 {
