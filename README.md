@@ -43,7 +43,7 @@
 {
       "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/tele-rtva/index.m3u8"
+            "https://stream.berosat.live/hls/rtva/rtva.m3u8"
           ],
 	  "number": "174",
           "subtitle": "All Channels",
@@ -135,7 +135,7 @@
 {
      "description": "Radio Télé Puissance est la première chaine chrétienne en République Democratique du Congo",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/tv-rtp/index.m3u8"
+            "https://stream.berosat.live/hls/rtp-hd/rtp-hd.m3u8"
           ],
 	  "number": "205",
           "subtitle": "All Channels",
@@ -169,7 +169,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/rtae2026/index.m3u8"
+            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
           ],
 	  "number": "205",
           "subtitle": "All Channels",
