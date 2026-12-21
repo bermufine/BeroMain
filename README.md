@@ -43,7 +43,7 @@
 {
       "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/rtva-hd/index.m3u8"
+            "https://pro-iptv.berosat.live/hls/tele-rtva/index.m3u8"
           ],
 	  "number": "174",
           "subtitle": "All Channels",
