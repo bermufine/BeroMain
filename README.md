@@ -135,7 +135,7 @@
 {
      "description": "Radio Télé Puissance est la première chaine chrétienne en République Democratique du Congo",
           "sources": [
-            "https://stream.berosat.live/hls/rtp-hd/rtp-hd.m3u8"
+            "https://pro-iptv.berosat.live/hls/rtp-hd/index.m3u8"
           ],
 	  "number": "205",
           "subtitle": "All Channels",
@@ -169,7 +169,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Radio Television Armee de l'Eternel (RTAE HD), la première chaine chrétienne en République Democratique du Congo sur TNT",
           "sources": [
-            "https://stream.berosat.live/hls/rtae/rtae.m3u8"
+            "https://pro-iptv.berosat.live/hls/rtae-hd/index.m3u8"
           ],
 	  "number": "205",
           "subtitle": "All Channels",
