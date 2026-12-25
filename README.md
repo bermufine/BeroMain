@@ -10,16 +10,16 @@
           "thumb": "https://od.lk/thumb/NDZfOTkxOTMzMzFfdjNjMEk",
           "title": "S-MARTIN TV"
 },
-		  
+
 {
-     "description": "FryComs TV est une Television d’information générale qui  émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu.",
+      "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
+            "https://stream.berosat.live/hls/rtva/rtva.m3u8"
           ],
-	  "number": "511",
+	  "number": "174",
           "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ5Xw",
-          "title": "FRYCOMS TV"
+          "thumb": "https://od.lk/thumb/NDZfMTAxMTMzMjgzX0VZV0Ns",
+          "title": "RTVA"
 },
 
 { 
@@ -41,17 +41,6 @@
 },
 
 {
-      "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
-          "sources": [
-            "https://stream.berosat.live/hls/rtva/rtva.m3u8"
-          ],
-	  "number": "174",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDZfMTAxMTMzMjgzX0VZV0Ns",
-          "title": "RTVA"
-},
-
-{
      "description": "Gplus télévision, est une chaîne des Saints. Un jour dans le royaume de cieux. Nous émettons depuis la ville de Kinshasa en République Démocratique du Congo",
           "sources": [
             "https://stream.berosat.live/hls/gplus-tv/gplus-tv.m3u8"
@@ -61,6 +50,17 @@
           "thumb": "https://od.lk/s/NDZfOTE0MjEzMjhf/Gplustv.jpg",
           "title": "GPLUS TV"
 }, 
+
+{
+     "description": "FryComs TV est une Television d’information générale qui  émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu.",
+          "sources": [
+            "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8"
+          ],
+	  "number": "511",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQ5Xw",
+          "title": "FRYCOMS TV"
+},
 
 {
      "description": "KMK TV (Kreativ Média Kongo) est une chaîne de télévision congolaise commerciale et généraliste, bâtie sur les piliers de la créativité, de l’innovation et du professionnalisme. Notre mission est claire : informer, divertir et inspirer le public congolais ainsi que le monde entier à travers des contenus riches, dynamiques et porteurs de valeurs. Nous nous positionnons comme une plateforme audiovisuelle moderne et stratégique, ouverte sur le monde et connectée aux réalités du public d’aujourd’hui. Grâce à une programmation variée – actualités, magazines, divertissements, culture, éducation, économie, talk-shows, et émissions de société – KMK TV se distingue comme un carrefour d’idées, d’opportunités et d’expression pour tous. Pour les annonceurs, institutions et marques, KMK TV offre une visibilité nationale et internationale de haut niveau, grâce à une diffusion de qualité et à une audience diversifiée et engagée. Slogan : Vous servir, c’est notre devoir. 🌐 Contact : kmktvcommerciale@gmail.com 📢 KMK TV – Là où la créativité rencontre l’excellence pour servir le Congo et le monde.",
@@ -724,6 +724,51 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 },
 
 {
+     "description": "Pro FM television la Fréquence de pro par le Pro, Nous sommes une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
+          "sources": [
+            "https://stream.berosat.live/hls/pro-tv/pro-tv.m3u8"
+          ],
+	  "number": "178",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDNfNDcxMTY2NzFf",
+          "title": "PRO TV"
+},
+{
+     "description": "Moba Vision TV est une Television généraliste depuis la République démocratique du Congo.",
+          "sources": [
+            "https://stream.berosat.live/hls/moba-vision/moba-vision.m3u8"
+          ],
+	  "number": "155",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjVf",
+          "title": "MOBA-VISION"
+},
+
+{
+      "description": "Amani TV est une chaîne généraliste émettant depuis République démocratique du Congo",
+          "sources": [
+            "https://stream.berosat.live/hls/amani-tv/amani-tv.m3u8"
+          ],
+	  "number": "166",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MThf",
+          "title": "AMANI TV"
+ }, 
+ 
+{ 
+      "description": "La Radio-Télévision nationale congolaise est créée en 1945. Elle prend le nom de « Office zaïrois de radiodiffusion et de télévision (OZRT) » à l'époque du Zaïre de 1971 à 1997, elle était d'ailleurs la seule agence zaïroise à diffuser sur les ondes hertziennes depuis la loi de 1972. Elle a pris son nom actuel le 17 mai 1997, à la suite de l'arrivée au pouvoir d'AFDL, le parti de Laurent-Désiré Kabila.", "sources": [ "https://tnt-television.com/RTNC_ZAP/index.m3u8" ], "number": "99", "subtitle": "All Channels", "thumb": "https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png", "title": "RTNC HD" },
+ {
+     "description": "Elan TV est une Télévision est une chaîne generaliste pour vos divertissement avec sport. film évasion, musique, émissions.cultes etc... Nous Émettons depuis la République Démocratique du Congo. Pour tout contact : garcialdj0@gmail.com",
+          "sources": [
+            "https://stream.berosat.live/hls/elan-tv/elan-tv.m3u8"
+          ],
+	  "number": "165",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjFf",
+          "title": "ELAN TV"
+},
+
+{
      "description": "Saint Martin est une chaîne de télévision privée basée en Cote d'Ivoire",
           "sources": [
             "https://ip-pro.berosat.live/hls/live/SM-TV/index.m3u8"
@@ -805,26 +850,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "title": "ORTOLAN TV"
 },
 
- {
-     "description": "Pro FM television la Fréquence de pro par le Pro, Nous sommes une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
-          "sources": [
-            "https://stream.berosat.live/hls/pro-tv/pro-tv.m3u8"
-          ],
-	  "number": "178",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDNfNDcxMTY2NzFf",
-          "title": "PRO TV"
-},
-{
-     "description": "Moba Vision TV est une Television généraliste depuis la République démocratique du Congo.",
-          "sources": [
-            "https://stream.berosat.live/hls/moba-vision/moba-vision.m3u8"
-          ],
-	  "number": "155",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjVf",
-          "title": "MOBA-VISION"
-},
+
 
 {
      "description": "infos Plus Magazine télévision, est une chaîne généraliste émettant en République Démocratique du Congo, Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques.",
@@ -837,27 +863,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "title": "INFO+ HD"
 },
 
-{
-      "description": "Amani TV est une chaîne généraliste émettant depuis République démocratique du Congo",
-          "sources": [
-            "https://stream.berosat.live/hls/amani-tv/amani-tv.m3u8"
-          ],
-	  "number": "166",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MThf",
-          "title": "AMANI TV"
- }, 
-   { "description": "La Radio-Télévision nationale congolaise est créée en 1945. Elle prend le nom de « Office zaïrois de radiodiffusion et de télévision (OZRT) » à l'époque du Zaïre de 1971 à 1997, elle était d'ailleurs la seule agence zaïroise à diffuser sur les ondes hertziennes depuis la loi de 1972. Elle a pris son nom actuel le 17 mai 1997, à la suite de l'arrivée au pouvoir d'AFDL, le parti de Laurent-Désiré Kabila.", "sources": [ "https://tnt-television.com/RTNC_ZAP/index.m3u8" ], "number": "99", "subtitle": "All Channels", "thumb": "https://od.lk/s/M18yNzQwMDgxMTZf/rtncone.png", "title": "RTNC HD" },
- {
-     "description": "Elan TV est une Télévision est une chaîne generaliste pour vos divertissement avec sport. film évasion, musique, émissions.cultes etc... Nous Émettons depuis la République Démocratique du Congo. Pour tout contact : garcialdj0@gmail.com",
-          "sources": [
-            "https://stream.berosat.live/hls/elan-tv/elan-tv.m3u8"
-          ],
-	  "number": "165",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/M18zMzA5NDg0MjFf",
-          "title": "ELAN TV"
-},
+ 
 
 {
      "description": "Espec télévision est une chaîne qui nous réconcilie avec le CHRIST, Évangélisations, Prédications et Enseignants de la Parole de DIEU, Prières d’impact, Transformation....",
