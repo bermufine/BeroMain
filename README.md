@@ -327,7 +327,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
 {
      "description": "Prestone  Télévision est ume chaîne privee émettant depuis la République Démocratique du Congo.",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/prestone-tv/index.m3u8"
+            "https://stream.berosat.live/hls/prestone-tv/prestone-tv.m3u8"
           ],
 	  "number": "144",
           "subtitle": "All Channels",
