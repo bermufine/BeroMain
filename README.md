@@ -316,7 +316,7 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
  {
      "description": "Biolo tv HD est ume chaîne privee émettant depuis la République Démocratique du Congo",
           "sources": [
-            "https://pro-iptv.berosat.live/hls/bilolo_hd/index.m3u8"
+            "https://pro-iptv.berosat.live/hls/biolo_hd/index.m3u8"
           ],
 	  "number": "102",
           "subtitle": "All Channels",
