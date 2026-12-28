@@ -313,6 +313,28 @@ Nos adresses, nous sommes situé au numéro 9,avenue de la gare,quartier centre-
           "title": "RTE TV HD"
  },
 
+ {
+     "description": "Biolo tv HD est ume chaîne privee émettant depuis la République Démocratique du Congo",
+          "sources": [
+            "https://pro-iptv.berosat.live/hls/bilolo_hd/index.m3u8"
+          ],
+	  "number": "102",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAzMTMxNjAxX3JwajlW",
+          "title": "BIOLO-TV HD"
+},
+
+{
+     "description": "Prestone  Télévision est ume chaîne privee émettant depuis la République Démocratique du Congo.",
+          "sources": [
+            "https://pro-iptv.berosat.live/hls/prestone-tv/index.m3u8"
+          ],
+	  "number": "144",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAzMTMxNzAwXzdqMXJB",
+          "title": "PRESTONE-TV"
+},
+
 {
      "description": "BSM TV (La Bonne Semence dans le Monde Télévision) est ume chaîne chrétienne émettant depuis Kinshasa en République Démocratique du Congo",
           "sources": [
@@ -1099,16 +1121,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
           "title": "EXPLOITS TV"
 },
 
-{
-     "description": "Central Voice Television is a broadcasting channel from Zambia",
-          "sources": [
-            "http://ipP-pro.berosat.live/hls/live/CENTRAL-VOICE/index.m3u8"
-          ],
-	  "number": "102",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDQxXw",
-          "title": "CENTRAL VOICE"
-},
+
 
  
 
@@ -1126,16 +1139,7 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
  { "description": "Finesse Monde TV, une Chaîne de l'actualité et de publicité, Notre Slogan : Nous Sommes au Cœur de Votre Succès. Nous émettons depuis la ville de Lubumbashi en R.D.Congo", "sources": [ "https://stream.berosat.live/hls/finesse-monde/finesse-monde.m3u8" ], "number": "12", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/M18zMzA5NDg3ODdf", "title": "FINESSE MONDE TV"}, 
  
 
- {
-     "description": "Centre Evangelique Parole Vivante TV est une chaîne généraliste chrétienne qui diffuse que des predications, des informations, musiques, magazine et autres chritienne....",
-          "sources": [
-            "https://stream.berosat.live/hls/cepv/cepv.m3u8"
-          ],
-	  "number": "144",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NDNfNDcxMDM2MzBf",
-          "title": "CEPV TV"
-},
+ 
 
 
 {
