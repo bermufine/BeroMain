@@ -14,7 +14,7 @@
 {
      "description": "ROUTE PRO TV est une chaîne de télévision sportive appartenant au groupe HONORA ARENA GROUP, dédiée à la promotion, à la valorisation et au développement du football africain et mondial. À travers ses programmes, reportages, émissions, interviews, documentaires et retransmissions sportives.",
           "sources": [
-            "https://ip-pro.berosat.live/hls/live/ROUTE-PRO/index.m3u8"
+            "https://stream.berosat.live/hls/route-pro/route-pro.m3u8"
           ],
 	  "number": "132",
           "subtitle": "All Channels",
