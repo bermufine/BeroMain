@@ -12,6 +12,18 @@
 },
 
 {
+     "description": "ROUTE PRO TV est une chaîne de télévision sportive appartenant au groupe HONORA ARENA GROUP, dédiée à la promotion, à la valorisation et au développement du football africain et mondial. À travers ses programmes, reportages, émissions, interviews, documentaires et retransmissions sportives.",
+          "sources": [
+            "https://ip-pro.berosat.live/hls/live/ROUTE-PRO/index.m3u8"
+          ],
+	  "number": "132",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAzMjkwNDA2X2o4MzhX",
+          "title": "ROUTE PRO TV"
+},
+
+
+{
       "description": "La Radio Télévision la Voix de l'Aigle (RTVA ) en sigle est une chaîne chrétienne qui diffuse le message du temps de la fin prêché par le prophète de Dieu William Marion Branham.   Avec comme promoteur le reverend Baruti Kasongo Leonard.  La RTVA diffuse fondée en 2003 et émettant depuis la ville province de Kinshasa en République Démocratique du Congo. Pour tout contact : +243 81 22 99 775",
           "sources": [
             "https://stream.berosat.live/hls/rtva/rtva.m3u8"
@@ -72,6 +84,17 @@
           "thumb": "https://od.lk/s/NzZfMTIyMTk4MDY4Xw/kmk.jpg",
           "title": "KMK TV"
 },
+
+{
+     "description": "Eloko Star TV est une Television générale depusn République démocratique du Congo.",
+          "sources": [
+            "https://stream.berosat.live/hls/eloko-tv/eloko-tv.m3u8"
+          ],
+	  "number": "127",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/s/NDZfOTE2NjkwODVf/ElokostarTV.jpg",
+          "title": "ELOKO STAR"
+ },
 
 { 
   		"description": "Golgotha télévision est une chaîne chrétienne généraliste émettant à partir de Lubumbashi en RDC. Sa ligne éditoriale est enracinée dans le christianisme faisant ainsi la promotion de l Evangile   à travers sa diffente programmation. Une chaîne chrétienne généraliste qui permet aux chrétiens et non chrétiens de s informer, de se divertir avec des programmes responsables.", "sources": [ "https://stream.berosat.live/hls/golgotha-tv/golgotha-tv.m3u8" ], "number": "49", "subtitle": "All Channels", "thumb": "https://od.lk/thumb/NzNfMTM1MDQyMDUwXw", "title": "GOLGOTHA TV"
@@ -1238,7 +1261,7 @@ Dominion TV — Raising a generation called to reign in Christ",
           "sources": [
             "https://stream.berosat.live/hls/dominion-tv/dominion-tv.m3u8"
           ],
-	  "number": "132",
+	  "number": "",
           "subtitle": "All Channels",
           "thumb": "https://od.lk/s/NDZfOTE3MDk1MThf/Domingos.jpg",
           "title": "DOMINION TV"
@@ -1290,18 +1313,6 @@ Disponible 24/24 pour tout problème de promotion musicale, diffusion de bande s
           "thumb": "https://od.lk/s/NzZfMTIyMTk3OTQ4Xw/toseka.jpg",
           "title": "TOSEKA TV"
 },
-
-
- {
-     "description": "Eloko Star TV est une Television générale depusn République démocratique du Congo.",
-          "sources": [
-            "https://stream.berosat.live/hls/eloko-tv/eloko-tv.m3u8"
-          ],
-	  "number": "127",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/s/NDZfOTE2NjkwODVf/ElokostarTV.jpg",
-          "title": "ELOKO STAR"
- },
  
 {
      "description": "H3 tv, est une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
