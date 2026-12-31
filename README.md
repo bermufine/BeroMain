@@ -156,6 +156,17 @@
 },
 
 {
+     "description": "Department de la Jeunesse de l'église E.U.P.C est une chaîne Chrétienne émettant en République démocratique du Congo",
+          "sources": [
+            "https://stream.berosat.live/hls/jeupc-tv/jeupc-tv.m3u8"
+          ],
+	  "number": "208",
+          "subtitle": "All Channels",
+          "thumb": "https://od.lk/thumb/NDZfMTAzNDk5OTEwX0RaSFNE",
+          "title": "JEUPC TV"
+},
+
+{
      "description": "Radio Télé Puissance est la première chaine chrétienne en République Democratique du Congo",
           "sources": [
             "https://stream.berosat.live/hls/rtp-hd/rtp-hd.m3u8"
@@ -843,16 +854,6 @@ GUILD TV  est une chaîne moderne et dynamique qui met en lumière la culture, l
 
 
 
-{
-     "description": "SMK Kongo est une chaîne de télévision basée sur l'économie, emettant en République démocratique du Congo",
-          "sources": [
-            "https://stream.berosat.live/hls/smk-kongo/smk-kongo.m3u8"
-          ],
-	  "number": "208",
-          "subtitle": "All Channels",
-          "thumb": "https://od.lk/thumb/NzNfMTQ3NzcwOTU4X0s2Vzgy",
-          "title": "SMK KONGO"
-},
 {
      "description": "Bosenga ya Peuple télévision est une chaîne socio-politique qui émettantons depuis Kinshasa en République Démocratique du Congo. Nous Sommes sur Youtube, tiktok et Facebook / contact nous+243 824144053",
           "sources": [
